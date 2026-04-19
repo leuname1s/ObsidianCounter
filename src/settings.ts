@@ -1,18 +1,22 @@
 import {App, PluginSettingTab, Setting} from "obsidian";
-import MyPlugin from "./main";
+import CounterPlugin from "./main";
 
-export interface MyPluginSettings {
+export interface CounterPluginSettings {
+	counters: Record<string, number>;
+	customNames: Record<string, string>;
 	mySetting: string;
 }
 
-export const DEFAULT_SETTINGS: MyPluginSettings = {
+export const DEFAULT_SETTINGS: CounterPluginSettings = {
+	counters: {},
+	customNames: {},
 	mySetting: 'default'
 }
 
-export class SampleSettingTab extends PluginSettingTab {
-	plugin: MyPlugin;
+export class CounterSettingTab extends PluginSettingTab {
+	plugin: CounterPlugin;
 
-	constructor(app: App, plugin: MyPlugin) {
+	constructor(app: App, plugin: CounterPlugin) {
 		super(app, plugin);
 		this.plugin = plugin;
 	}

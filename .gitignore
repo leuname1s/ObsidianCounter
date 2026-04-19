@@ -20,3 +20,10 @@ data.json
 
 # Exclude macOS Finder (System Explorer) View States
 .DS_Store
+
+compose.override.yaml
+.env
+opencode.json
+opencode
+.opencode/
+.opencodeignore
